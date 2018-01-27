@@ -9,11 +9,11 @@
 # Prizes (Stay Tuned)
 We're excited to announce that we'll be providing three teams with some amazing prizes! If we pick your team as one of our top three, here's what you'll take home with you:
 
-|    Place    | Prize | ✈️ |
-| ------------- |:-------------|:------|
-|🥇 **First**| Fasten your seatbelt | 👩‍✈️
-|🥈 **Second**| Make sure your tray table is secured | 🍽
-|🥉 **Third**| Prepare for takeoff | 🍿
+|    Place    | Prize | Invite to AA Hackwars V |
+| ------------- |:-------------|:------:|
+|🥇 **First**| (2) round trip economy airfare tickets to any Europe city American flies to OR (1) round trip economy ticket to Asia/Australia/New Zealand city that American flies to | ✅
+|🥈 **Second**| (2) round trip economy tickets to any domestic city American flies to, including Hawaii and Alaska. | ✅
+|🥉 **Third**| (1) round trip economy ticket to any domestic city American flies to, including Hawaii and Alaska. | ✅
 
 
 <br/>
@@ -50,5 +50,5 @@ We'll be looking at the following aspects of your hack when evaluating top hacks
 * Likelihood of your app improving our customer’s experience
 * Commercialization potential of your idea
 * Impact to airline operations
-* **Look and Feel**: does your hack look good? 
+* **Look and Feel**: does your hack look good?
 * **Functionality**: does your hack work?
