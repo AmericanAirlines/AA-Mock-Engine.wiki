@@ -11,7 +11,7 @@ We're excited to announce that we'll be providing three teams with some amazing 
 
 |    Place    | Prize | Invite to AA Hackwars V |
 | ------------- |:-------------|:------:|
-|🥇 **First**| (2) round trip economy airfare tickets to any Europe city American flies to OR (1) round trip economy ticket to Asia/Australia/New Zealand city that American flies to | ✅
+|🥇 **First**| (2) round trip economy airfare tickets to any European city American flies to OR (1) round trip economy ticket to Asia/Australia/New Zealand city that American flies to | ✅
 |🥈 **Second**| (2) round trip economy tickets to any domestic city American flies to, including Hawaii and Alaska. | ✅
 |🥉 **Third**| (1) round trip economy ticket to any domestic city American flies to, including Hawaii and Alaska. | ✅
 
