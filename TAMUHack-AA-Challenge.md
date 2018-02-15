@@ -6,7 +6,7 @@
 
 <br/>
 
-# Prizes (Stay Tuned)
+# Prizes
 We're excited to announce that we'll be providing three teams with some amazing prizes! If we pick your team as one of our top three, here's what you'll take home with you:
 
 |    Place    | Prize | Invite to AA Hackwars V |
