@@ -1,5 +1,5 @@
 <p align="center">
-<img src ="https://www.aa.com/newamerican/img/logo.png">
+<img src ="https://www.aa.com/content/images/chrome/rebrand/aa-logo.png">
 </p>
 
 *Thousands of people fly American each and every day.  This awesome responsibility leads to awesome opportunities - help us elevate the customer, employee, and company to new altitudes with your innovative hacks...*
