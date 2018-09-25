@@ -1,1 +1,21 @@
-Welcome to the AA-Mock-Engine wiki!
+<p align="center">
+<img src ="https://www.aa.com/content/images/chrome/rebrand/aa-logo.png">
+</p>
+
+*Thousands of people fly American each and every day.  This awesome responsibility leads to awesome opportunities - help us elevate the customer, employee, and company to new altitudes with your innovative hacks...*
+
+<br/>
+
+## American Airlines ❤️s Hackathons
+We're big on attending hackathons, sharing our tech, and helping students have an amazing time. We update this page periodically with a list of our future events. Come join us for a chance to meet our team, learn more about what we do, and win some great prizes!
+
+### 2018
+- [TAMUHack](https://github.com/AmericanAirlines/AA-Mock-Engine/wiki/TAMUHack-AA-Challenge) ✅
+- [Tech Connext](https://github.com/AmericanAirlines/AA-Mock-Engine/wiki/Tech-Connext-2018)
+- [HackTX](https://github.com/AmericanAirlines/AA-Mock-Engine/wiki/HackTX-2018)
+
+### 2019
+- [TAMUHack](https://github.com/AmericanAirlines/AA-Mock-Engine/wiki/TAMUHack-2019)
+
+
+If you're interested in having AA attend your hackathon, please reach out to [caroline.blades@aa.com](mailto:caroline.blades@aa.com?subject=Hackathons)
