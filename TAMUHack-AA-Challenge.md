@@ -6,18 +6,6 @@
 
 <br/>
 
-# Prizes
-We're excited to announce that we'll be providing three teams with some amazing prizes! If we pick your team as one of our top three, here's what you'll take home with you:
-
-|    Place    | Prize | Invite to AA Hackwars V |
-| ------------- |:-------------|:------:|
-|🥇 **First**| (2) round trip economy airfare tickets to any European city American flies to OR (1) round trip economy ticket to Asia/Australia/New Zealand city that American flies to | ✅
-|🥈 **Second**| (2) round trip economy tickets to any domestic city American flies to, including Hawaii and Alaska. | ✅
-|🥉 **Third**| (1) round trip economy ticket to any domestic city American flies to, including Hawaii and Alaska. | ✅
-
-
-<br/>
-
 # Rules
 We'll pick the top three teams based on the [Evaluation Criteria](#evaluation-criteria) defined below. Attendees and hacks must adhere to **all** TAMUHack rules and conditions. We reserve the right to perform a technical inspection for any hack.
 
