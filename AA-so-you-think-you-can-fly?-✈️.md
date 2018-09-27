@@ -6,4 +6,4 @@
 * Flight distance will be measured with a standardized tape measure or laser. Distance will be measured from the from the starting line to the final resting spot. Results will be counted in feet/in.
 
 # Prizes
-Prizes vary by event and will be awarded based on longest flown distance! Come by the event and talk with our team for more information.
+Prizes vary by event and will be awarded based on flown distance! Come by the event and talk with our team for more information.
