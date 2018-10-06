@@ -9,7 +9,7 @@ Thousands of people fly American each and every day. This awesome responsibility
 * When should I leave for the airport?
 
 ## Judging Criteria
-* 33% - Does your app improve the customer experience?
+* 34% - Does your app improve the customer experience?
 * 33% - Look and feel, is your app elegant?
 * 33% - Your app story and quality of your pitch
 
