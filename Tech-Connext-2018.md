@@ -13,6 +13,8 @@ Thousands of people fly American each and every day. This awesome responsibility
 * 33% - Look and feel, is your app elegant?
 * 33% - Your app story and quality of your pitch
 
+<br/>
+
 # AA API Challenge
 Think your team has what it takes to make a hack that will really impress us? Check out the information below on how to take on our **API Challenge** and get a chance at winning some great prizes!
 
