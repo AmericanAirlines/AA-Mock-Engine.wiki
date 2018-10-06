@@ -10,12 +10,12 @@
 We're big on attending hackathons, sharing our tech, and helping students have an amazing time. We update this page periodically with a list of our future events. Come join us for a chance to meet our team, learn more about what we do, and win some great prizes!
 
 ### 2018
-- [TAMUHack](../../wiki/TAMUHack-2018) ✅
-- [Tech Connext](../../wiki/Tech-Connext-2018)
-- [HackTX](../../wiki/HackTX-2018)
+- [TAMUHack](../wiki/TAMUHack-2018) ✅
+- [Tech Connext](../wiki/Tech-Connext-2018)
+- [HackTX](../wiki/HackTX-2018)
 
 ### 2019
-- [TAMUHack](../../wiki/TAMUHack-2019)
+- [TAMUHack](../wiki/TAMUHack-2019)
 
 
 If you're interested in having AA attend your hackathon, please reach out to [caroline.blades@aa.com](mailto:caroline.blades@aa.com?subject=Hackathons)
