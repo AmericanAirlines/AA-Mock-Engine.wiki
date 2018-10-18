@@ -2,28 +2,25 @@
 <img src ="https://www.aa.com/content/images/chrome/rebrand/aa-logo.png">
 </p>
 
-# HackTX Judging
-Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the day of travel customer experience with your innovative hacks helping our customers answer the following questions:
-* What can I take with me?
-* How should I get to the airport?
-* When should I leave for the airport?
-
-# AA API Challenge
-Think your team has what it takes to make a hack that will really impress us? Check out the information below on how to take on our **API Challenge** and get a chance at winning some great prizes!
+# HackTX Challenge
+Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
 
 ## General Rules
 Attendees and hacks must adhere to **all** HackTX rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-* **50% - Technical complexity**: How technically complex is your solution? This score will be based on the number of APIs / integrations used. Team must provide the judge API REQUEST and RESPONSE or code review of integration usage. Retrieving flight data through the AA Mock Engine or other API will improve your score.
-* **30% - Quality**: Quality will be determined by the smoothness of your demo. Technical issues and/or crashes will deduct from your score. Proof of automated testing can improve your score.
-* **20% - Look and Feel**: Was your product designed well? Does it have a solid user experience? Is it optimized for multiple screen sizes?
+* **34%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
+* **33%** - Look and Feel
+* **33%** - Functionality
 
 ## Prizes
-Each member of the team that wins our API Challenge will receive a **13”, 128GB MacBook Pro**
+Each team member from the top three teams will receive prizes according to the following:
+* **1st Place** - Miles for (2) round trip economy airfare tickets to any European city where American flies OR (1) round trip economy ticket to any Asia/Australia/New Zealand city where American flies (100,000 AAdvantage Miles)
+* **2nd Place** - Miles for (1) round trip economy airfare tickets to any European city where American flies OR (2) round trip economy tickets to any domestic city where American flies, including Hawaii and Alaska (50,000 AAdvantage Miles)
+* **3rd Place** - Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (25,000 AAdvantage Miles)
 
 ### HackWars Invitation
-One lucky team will be invited to participate in Hack Wars VI, an American Airlines internal hackathon in Dallas, Texas in Spring 2019 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. The winning team will be selected from the top 3 BE HackTX Hackathon teams and the AA API winner. Free flights and accommodation for the event accompany an invitation.
+One lucky team will be invited to participate in Hack Wars VI, an American Airlines internal hackathon in Dallas, Texas in Spring 2019 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation.
 
 ### So you think you can fly?
-Want to have some fun while getting a chance to win an **Apple TV 4k**? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+Want to have some fun while getting a chance to win a **Star Wars X Wing Drone** or **Amazon Gift Card**? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
