@@ -11,7 +11,7 @@ We're big on attending hackathons, sharing our tech, and helping students have a
 
 ### 2018
 - [TAMUHack](TAMUHack-2018) ✅
-- [Tech Connext](Tech-Connext-2018)
+- [Tech Connext](Tech-Connext-2018) ✅
 - [HackTX](HackTX-2018)
 
 ### 2019
