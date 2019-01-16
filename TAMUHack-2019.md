@@ -28,4 +28,8 @@ Each team member from the top three teams will receive prizes according to the f
 One lucky team will be invited to participate in Hack Wars VI, an American Airlines internal hackathon in Dallas, Texas in May 2019 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation.
 
 ### So you think you can fly?
-Want to have some fun while getting a chance to win a **Star Wars X Wing Drone** or **Amazon Gift Card**? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+
+- Fist Place: **Apple AirPods**
+- Second Place: **$50 Amazon Gift Card**
+- Third Place: **$25 Amazon Gift Card**
