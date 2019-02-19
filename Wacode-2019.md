@@ -16,6 +16,6 @@ Attendees and hacks must adhere to **all** Wacode rules and policies. We reserve
 
 ## Prizes
 Each team member from the winning team will receive the following:
-* **3rd Place** - Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (25,000 AAdvantage Miles)<sup>1</sup>
+Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (25,000 AAdvantage Miles)<sup>1</sup>
 
 <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
