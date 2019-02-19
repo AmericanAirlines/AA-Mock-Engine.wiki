@@ -12,7 +12,7 @@ Attendees and hacks must adhere to **all** Wacode rules and policies. We reserve
 * **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
 * **25%** - Look and Feel
 * **25%** - Functionality
-* **25%**  - API Utilization (use [our Mock Engine](../) or some other source of data)
+* **25%**  - API Utilization (use some form data from an external API, like [our Mock Engine](../))
 
 ## Prizes
 Each team member from the winning team will receive the following:
