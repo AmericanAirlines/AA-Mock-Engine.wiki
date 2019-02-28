@@ -14,7 +14,7 @@ We’d like you to build an innovative hack which addresses one or more of these
 Attendees and hacks must adhere to **all** Wacode rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-We will use the following criteria (modified from the Wacode criteria) to judge which team will win our challenge:
+We will use the following criteria (adapted from the Wacode criteria) to judge which team will win our challenge:
 - **Impact**: How well does the solution address the challenge?
 - **Innovation & Creativity**: How creative is the solution?
 - **Design**: Is the solution well thought out and designed?
