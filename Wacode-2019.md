@@ -23,7 +23,7 @@ We will use the following criteria (adapted from the Wacode criteria) to judge w
   - _Idea/Roadmap_: Is your idea well thought out? Do you have a roadmap for how to implement it? What is the long-term sustainability/feasibility of the idea? Can you pitch the idea well?
 
 ## Prizes
-Each team member from the winning team will receive the following:
+Each team member from the winning team (max of 5) will receive the following:
 
 Miles for **(1) round trip economy ticket to any domestic city where American flies**, including Hawaii and Alaska (30,000 AAdvantage Miles)<sup>1</sup>
 
