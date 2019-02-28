@@ -3,16 +3,23 @@
 </p>
 
 # Wacode Challenge
-Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
+Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities to help one another. [American is passionate about giving back](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/let-good-take-flight.jsp?anchorLocation=DirectURL&title=letgoodtakeflight) and we focus on three main areas: 
+- **[Our heroes](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/our-heroes.jsp)**: Supporting U.S. military members and honoring their selfless sacrifice
+- **[Our well-being](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/our-wellbeing.jsp)**: To improve wellness and bring hope to patients
+- **[Our social good](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/our-social-good.jsp)**: Meeting the needs of global citizens by improving stability, health and care
+
+We’d like you to build an innovative hack which addresses one or more of these categories that we could use to make an even greater impact.
 
 ## General Rules
 Attendees and hacks must adhere to **all** Wacode rules and policies. We reserve the right to perform a technical inspection for any hack.
 
+<!--
 ## Judging Criteria
 * **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
 * **25%** - Look and Feel
 * **25%** - Functionality
 * **25%**  - API Utilization (use some form data from an external API, like [our Mock Engine](../))
+-->
 
 ## Prizes
 Each team member from the winning team will receive the following:
