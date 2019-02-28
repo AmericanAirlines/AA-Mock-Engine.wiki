@@ -8,22 +8,23 @@ Thousands of people fly American each and every day. This awesome responsibility
 - **[Our well-being](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/our-wellbeing.jsp)**: To improve wellness and bring hope to patients
 - **[Our social good](https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/our-social-good.jsp)**: Meeting the needs of global citizens by improving stability, health and care
 
-We’d like you to build an innovative hack which addresses one or more of these categories that we could use to make an even greater impact.
+We’d like you to build an innovative hack which addresses one or more of these categories that American could implement to make an even greater impact.
 
 ## General Rules
 Attendees and hacks must adhere to **all** Wacode rules and policies. We reserve the right to perform a technical inspection for any hack.
 
-<!--
 ## Judging Criteria
-* **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
-* **25%** - Look and Feel
-* **25%** - Functionality
-* **25%**  - API Utilization (use some form data from an external API, like [our Mock Engine](../))
--->
+We will use the following criteria (modified from the Wacode criteria) to judge which team will win our challenge:
+- **Impact**: How well does the solution address the challenge?
+- **Innovation & Creativity**: How creative is the solution?
+- **Design**: Is the solution well thought out and designed?
+- **Implementation**: depending on your team’s skill set, we’ll judge your project in one of the following categories
+  - _Technical Implementation_: Does the app function? How challenging was the idea to implement? Does it utilize an API for real data? (any API can be used or you can use [ours](../))
+  - _Idea/Roadmap_: Is your idea well thought out? Do you have a roadmap for how to implement it? What is the long-term sustainability/feasibility of the idea? Can you pitch the idea well?
 
 ## Prizes
 Each team member from the winning team will receive the following:
 
-Miles for **(1) round trip economy ticket to any domestic city where American flies**, including Hawaii and Alaska (25,000 AAdvantage Miles)<sup>1</sup>
+Miles for **(1) round trip economy ticket to any domestic city where American flies**, including Hawaii and Alaska (30,000 AAdvantage Miles)<sup>1</sup>
 
 <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
