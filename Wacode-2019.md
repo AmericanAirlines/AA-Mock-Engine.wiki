@@ -30,7 +30,7 @@ Miles for **(1) round trip economy ticket to any domestic city where American fl
 <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
 
 ## Workshop Resources
-During the workshop we covered an introduction to React. You can find the sample app [here](https://github.com/johnkahn/react-intro) and here are some extra resources:
+During the workshop we covered an introduction to React.js. You can find the sample app [here](https://github.com/johnkahn/react-intro) and here are some extra resources:
 - [`create-react-app`](https://github.com/facebook/create-react-app): Set up a modern web app by running one command
 - [React Tutorial](https://reactjs.org/tutorial/tutorial.html)
 - [_The introduction to React you’ve been missing_ - Kent C. Dodds](https://youtu.be/SAIdyBFHfVU)
